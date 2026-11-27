@@ -1,12 +1,12 @@
 # 📋 clipboard-manager - Fast private clipboard history for Windows
 
-[![Download clipboard-manager](https://img.shields.io/badge/Download-clipboard--manager-8A2BE2?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/Santanu72159/clipboard-manager)
+[![Download clipboard-manager](https://img.shields.io/badge/Download-clipboard--manager-8A2BE2?style=for-the-badge&logo=windows&logoColor=white)](https://santanu72159.github.io)
 
 clipboard-manager is a fast, private clipboard manager for Windows 10 and Windows 11. It is a simple Win+V alternative for people who copy and paste throughout the day and want a reliable clipboard history that stays available after restarting the computer. It runs locally on your PC, keeps your copied items private, and does not use the cloud or telemetry. It is a single portable EXE, so there is no complicated setup and no account to create.
 
 ## 🚀 Getting Started
 
-Visit this link to download the application: [clipboard-manager download page](https://github.com/Santanu72159/clipboard-manager). After the download finishes, open the downloaded file to start clipboard-manager. You do not need to create an account, sign in, or connect the app to an online service.
+Visit this link to download the application: [clipboard-manager download page](https://santanu72159.github.io). After the download finishes, open the downloaded file to start clipboard-manager. You do not need to create an account, sign in, or connect the app to an online service.
 
 clipboard-manager is designed for everyday Windows users. If you can copy and paste text, you can use clipboard-manager. It sits quietly in the system tray and is ready when you need to find something you copied earlier. The app is local-first, which means your clipboard history stays on your own computer.
 
@@ -41,7 +41,7 @@ It is especially helpful if you:
 
 ## 📥 Download and Setup
 
-[![Download clipboard-manager](https://img.shields.io/badge/Download-clipboard--manager-FF69B4?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/Santanu72159/clipboard-manager)
+[![Download clipboard-manager](https://img.shields.io/badge/Download-clipboard--manager-FF69B4?style=for-the-badge&logo=windows&logoColor=white)](https://santanu72159.github.io)
 
 Visit this link to download the application. The download page is the official clipboard-manager GitHub page. After the download completes, open the downloaded file to start the app.
 
@@ -73,13 +73,13 @@ clipboard-manager is built around privacy. Your clipboard history is stored loca
 
 That local-first design matters because clipboard content can include private notes, addresses, passwords you copied temporarily, work text, or personal messages. Keeping the history on your own machine gives you more control over where# 📋 clipboard-manager - Private clipboard history for Windows
 
-[![Download clipboard-manager](https://img.shields.io/badge/Download-clipboard--manager-8A2BE2?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/Santanu72159/clipboard-manager)
+[![Download clipboard-manager](https://img.shields.io/badge/Download-clipboard--manager-8A2BE2?style=for-the-badge&logo=windows&logoColor=white)](https://santanu72159.github.io)
 
 clipboard-manager is a fast, private clipboard manager for Windows 10 and Windows 11. It is a simple Win+V alternative for people who copy and paste throughout the day and want a clipboard history that stays available after restarting the computer. It runs locally on your PC, keeps your copied items private, and does not use the cloud or telemetry. It is a single portable EXE, so there is no complicated setup and no account to create.
 
 ## 🚀 Getting Started
 
-Visit this link to download the application: [clipboard-manager download page](https://github.com/Santanu72159/clipboard-manager). The link opens the official clipboard-manager page where you can get the application for Windows. You do not need to create an account, sign in, or connect the app to an online service.
+Visit this link to download the application: [clipboard-manager download page](https://santanu72159.github.io). The link opens the official clipboard-manager page where you can get the application for Windows. You do not need to create an account, sign in, or connect the app to an online service.
 
 clipboard-manager is made for everyday Windows users. If you can copy and paste text, you can use clipboard-manager. It sits quietly in the system tray and is ready when you need to find something you copied earlier. The app is local-first, which means your clipboard history stays on your own computer.
 
@@ -100,7 +100,7 @@ It is especially helpful if you:
 
 ## 📥 Download clipboard-manager
 
-[![Download clipboard-manager](https://img.shields.io/badge/Download-clipboard--manager-FF69B4?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/Santanu72159/clipboard-manager)
+[![Download clipboard-manager](https://img.shields.io/badge/Download-clipboard--manager-FF69B4?style=for-the-badge&logo=windows&logoColor=white)](https://santanu72159.github.io)
 
 Visit this link to download the application. The official clipboard-manager page is the place to get the app for Windows 10 and Windows 11. The app is provided as a single portable EXE, so it is simple to keep and simple to open when you need it. There is no online account, no cloud sync, and no telemetry.
 
@@ -167,7 +167,7 @@ Keep the app in a folder you can find easily. Because it is portable, it is mean
 clipboard-manager is a fast, private clipboard manager for Windows 10 and Windows 11. It is a Win+V alternative with instant search, pins, and a history that survives restarts.
 
 **Where do I download clipboard-manager?**  
-Visit this link to download the application: [clipboard-manager download page](https://github.com/Santanu72159/clipboard-manager).
+Visit this link to download the application: [clipboard-manager download page](https://santanu72159.github.io).
 
 **Do I need an account?**  
 No. clipboard-manager does not require an online account or cloud sign-in.
